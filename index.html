@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Background Color Changer</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="card">
+    <header class="card-header">
+      <h1>🎨 Color Changer</h1>
+      <p class="subtitle">Click the buttons, choose a preset, or pick custom colors!</p>
+    </header>
+
+    <!-- Color Code Display -->
+    <div class="color-display-wrapper">
+      <span class="color-label">Active Color:</span>
+      <span id="colorCode" class="color-code">#4F46E5</span>
+      <button id="copyBtn" class="icon-btn" title="Copy color code">
+        📋
+      </button>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="controls">
+      <button id="randomBtn" class="btn primary-btn">
+        ✨ Random Color
+      </button>
+      <label class="btn secondary-btn color-picker-wrapper">
+        🎯 Custom Picker
+        <input type="color" id="colorPicker" value="#4F46E5" />
+      </label>
+    </div>
+
+    <!-- Presets -->
+    <div class="section">
+      <h3>Quick Presets</h3>
+      <div class="palette-grid">
+        <button class="preset-btn" style="background: #EF4444;" data-color="#EF4444" title="Crimson"></button>
+        <button class="preset-btn" style="background: #F97316;" data-color="#F97316" title="Orange"></button>
+        <button class="preset-btn" style="background: #F59E0B;" data-color="#F59E0B" title="Amber"></button>
+        <button class="preset-btn" style="background: #10B981;" data-color="#10B981" title="Emerald"></button>
+        <button class="preset-btn" style="background: #06B6D4;" data-color="#06B6D4" title="Cyan"></button>
+        <button class="preset-btn" style="background: #3B82F6;" data-color="#3B82F6" title="Blue"></button>
+        <button class="preset-btn" style="background: #8B5CF6;" data-color="#8B5CF6" title="Purple"></button>
+        <button class="preset-btn" style="background: #EC4899;" data-color="#EC4899" title="Pink"></button>
+        <button class="preset-btn" style="background: #0F172A;" data-color="#0F172A" title="Dark Slate"></button>
+        <button class="preset-btn" style="background: #F8FAFC;" data-color="#F8FAFC" title="Ghost White"></button>
+      </div>
+    </div>
+
+    <!-- Color History -->
+    <div class="section">
+      <h3>Recent History</h3>
+      <div id="recentContainer" class="recent-grid">
+        <span class="no-history">No history yet</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">Copied to clipboard! 🚀</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
